@@ -2,8 +2,6 @@
 
 <div align="center">
 
-![THINGXCLOUD Banner](https://via.placeholder.com/1200x300/0066cc/ffffff?text=THINGXCLOUD+TECHNOLOGIES)
-
 **Cloud & AI Consultancy**
 
 [![Website](https://img.shields.io/badge/Website-thingx.cloud-blue?style=flat-square)](https://www.thingx.cloud)
