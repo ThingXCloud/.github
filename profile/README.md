@@ -96,14 +96,12 @@ Our repositories showcase innovative solutions, frameworks, and tools we've deve
 
 ## 🌟 Why Choose THINGXCLOUD?
 
-```
-✨ Expertise         - Team of certified cloud and AI professionals
-🎯 Client-Focused    - Tailored solutions aligned with business goals
-🚀 Innovation        - Cutting-edge technology and best practices
-🤝 Partnership       - Collaborative approach with transparent communication
-💪 Proven Track      - Successful delivery across multiple industries
-🔒 Security First    - Compliance and security at the core
-```
+- ✨ Expertise         - Team of certified cloud and AI professionals
+- 🎯 Client-Focused    - Tailored solutions aligned with business goals
+- 🚀 Innovation        - Cutting-edge technology and best practices
+- 🤝 Partnership       - Collaborative approach with transparent communication
+- 💪 Proven Track      - Successful delivery across multiple industries
+- 🔒 Security First    - Compliance and security at the core
 
 ---
 
